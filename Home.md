@@ -1,5 +1,5 @@
-Android SDK	
-一个便于第三方应用使用趣皮士问答API的Android SDK
+# Android SDK	
+  一个便于第三方应用使用趣皮士问答API的Android SDK
 tripsters_sdk.jar : SDK的jar文件
 tripsters_sample工程 : 使用SDK的demo
 使用说明
