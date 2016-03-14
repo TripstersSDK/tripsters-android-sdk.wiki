@@ -23,4 +23,4 @@
 
 2. 使用消息推送
 > 趣皮士后台使用了百度云推送进行消息推送，如果让程序支持趣皮士的消息推送，需要软件自行集成百度云推送，集成方式参见百度云推送Android SDK开发文档http://push.baidu.com/doc/android/api。
-> （代码实现可参考tripsters_sample工程）
+> （代码实现可参考tripsters-android-sdk工程）
