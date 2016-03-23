@@ -103,7 +103,7 @@
             TripstersManager.init(this);
         }
 
-7. 此时您可以使用com.tripsters.android.net.NetRequest里的方法对趣皮士网络接口的进行调用了，接口返回的都是com.tripsters.android.model里的model对象
+7. 此时您可以使用com.tripsters.android.net.NetRequest里的方法对趣皮士的网络接口进行调用了，方法返回的都是com.tripsters.android.model里的model对象
 
 ### 其他说明
 1. 如何使用趣皮士网络接口和model
