@@ -1,14 +1,14 @@
-# Tripsters Android SDK (Android Studio版)
+## Tripsters Android SDK (Android Studio版)
 > **一个便于第三方应用使用趣皮士问答API的Android SDK**
 
-## 文件说明
+### 文件说明
 * tripsters-android-lib-1.0.aar : sdk的lib文件
 
 * lib module: lib的源代码，aar文件由该工程生成
 
 * app module: sdk的示例，使用了lib文件
 
-## 配置SDK
+### 配置SDK
 1. 将tripsters-android-lib-1.0.aar加入到项目的libs文件夹
 
 2. 配置项目的gradle
