@@ -9,9 +9,11 @@
 * app module: sdk的示例，使用了lib文件
 
 ### 配置SDK
-1. 将tripsters-android-lib-1.0.aar加入到项目的libs文件夹
+1. 申请趣皮士平台上的appid（请发邮箱到 wendong.li@tripsters.cn 进行申请）
 
-2. 配置项目的gradle
+2. 将tripsters-android-lib-1.0.aar加入到项目的libs文件夹
+
+3. 配置项目的gradle
 
     > 在android标签下添加以下内容
 
@@ -38,7 +40,7 @@
             compile(name: 'tripsters-android-lib-1.0', ext: 'aar')
         }
 
-3. 在AndroidManifest.xml里配置在趣皮士平台上申请的appid
+4. 在AndroidManifest.xml里配置在趣皮士平台上申请的appid
 
         <application>
             <!-- 其它配置 -->
@@ -49,7 +51,7 @@
                 android:value="您在趣皮士申请的appid" />
         </application>
 
-4. 使用趣皮士lib（集成趣皮士消息推送，如不集成见5）
+5. 使用趣皮士lib（集成趣皮士消息推送，如不集成见6）
 
     > 在项目的Application的onCreate回调中初始化lib库
 
@@ -90,7 +92,7 @@
                         }
                     }).execute();
 
-5. 使用趣皮士lib（不集成趣皮士消息推送，如集成见4）
+6. 使用趣皮士lib（不集成趣皮士消息推送，如集成见5）
 
     > 在项目的Application的onCreate回调中初始化lib库
 
@@ -100,6 +102,8 @@
 
             TripstersManager.init(this);
         }
+
+7. 此时您可以使用com.tripsters.android.net.NetRequest里的方法对趣皮士网络接口的进行调用了，接口返回的都是com.tripsters.android.model里的model对象
 
 ### 其他说明
 1. 如何使用趣皮士网络接口和model
