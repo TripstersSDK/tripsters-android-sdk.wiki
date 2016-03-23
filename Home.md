@@ -46,7 +46,7 @@
             <!-- 趣皮士平台上的APP ID -->
             <meta-data
                 android:name="tripsters_appid"
-                android:value="你在趣皮士申请的appid" />
+                android:value="您在趣皮士申请的appid" />
         </application>
 
 4. 使用趣皮士lib（集成趣皮士消息推送，如不集成见5）
