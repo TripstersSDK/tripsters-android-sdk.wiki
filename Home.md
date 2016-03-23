@@ -68,7 +68,7 @@
                 public void onPushAnswerClicked() {
                     // 问题回复消息点击的处理
                     // onReceivedAnswerClicked(TripstersSampleApplication.this);
-
+                    // 
                     // IntentUtils.sendUnreadChangedBroadcast(TripstersSampleApplication.this);
                 }
             });
