@@ -87,7 +87,7 @@
                                 // 用户登录成功后的其他操作
 
                                 // 如果注册push功能，用户登陆成功后需更新push信息
-                                TripstersManager.updateUserInfo();
+                                TripstersManager.updateUserInfo(result.getUserInfo());
                             }
                         }
                     }).execute();
